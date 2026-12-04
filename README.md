@@ -33,4 +33,4 @@ Python · JavaScript · p5.js · Processing · basil.js · Arduino and microcont
 ## Elsewhere
 
 - Part-time MSc at the University of Edinburgh. Coursework code, including work on particle swarm optimisation for training neural networks, is kept private under university rules.
-- Current projects not yet on GitHub: the **Portable Printer Archive** (a collection of portable printers and drawing machines) and **LLM-generated field guides** with automated layout.
+- Current projects not yet on GitHub: the **Portable Printer Archive** (a collection of portable printers and drawing machines and connected research ) 
