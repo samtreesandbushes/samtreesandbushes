@@ -1,6 +1,6 @@
 # Sam Rees
 
-Artist, lecturer and hackspace manager at the **Iceland University of the Arts** in Reykjavík. My work spans physical computing, generative design, AI and biological recording: robotic dioramas, interactive installations, DIY field tools for recording insects, and software that bends graphic design.
+Artist, lecturer and hackspace manager at the **Iceland University of the Arts** in Reykjavík. My work spans physical computing, generative design, AI and biological recording: robotic dioramas, interactive installations, DIY field tools for recording insects, and software that makes graphic design messy.
 
 I founded the IUA hackspace in 2017 and teach creative coding, physical computing and AI to art and design students. I'm also a long-time iNaturalist volunteer and identifier ([my 2026 year in review](https://www.inaturalist.org/stats/2026/sbushes)).
 
