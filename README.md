@@ -1,10 +1,14 @@
 # Sam Rees
 
-Artist, lecturer and hackspace manager at the **Iceland University of the Arts** in Reykjavík. My work spans physical computing, generative design, AI and biological recording: robotic dioramas, interactive installations, DIY field tools for recording insects, and software that makes graphic design messy.
+Artist, lecturer and hackspace manager at the **Iceland University of the Arts** in Reykjavík. My work spans physical computing, generative design, AI and biological recording: robotic dioramas, interactive installations, DIY field tools for recording insects - tools, hardware and software that makes deliberately messy design
 
-I founded the IUA hackspace in 2017 and teach creative coding, physical computing and AI to art and design students. I'm also a long-time iNaturalist volunteer and identifier ([my 2026 year in review](https://www.inaturalist.org/stats/2026/sbushes)).
+I founded the IUA hackspace in 2018 and have taught creative coding, physical computing and interactive media to art and design students at the university since 2014. 
 
-🌐 Portfolio: [ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/)
+🌐 My portfolio 2008-2018: [ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/)
+
+For my earliest portfolio 2003-2006 : https://github.com/samtreesandbushes/samsworld-archive
+
+I'm also a long-time iNaturalist volunteer and identifier ([my 2026 year in review](https://www.inaturalist.org/stats/2026/sbushes)).
 
 ---
 
@@ -19,8 +23,6 @@ A Jupyter notebook that exports iNaturalist observations into iRecord-ready spre
 **[basiljs](https://github.com/samtreesandbushes/basiljs)**
 Generative typography and automated book layout for Adobe InDesign using basil.js: random type effects, rotated frame layouts and a data-driven comic generator.
 
-**[student-support](https://github.com/samtreesandbushes/student-support)**
-Teaching examples from the hackspace: Arduino motors, sensors and sound; Processing with Leap Motion and face tracking; p5.js sketches; TouchDesigner and Spark AR.
 
 ---
 
