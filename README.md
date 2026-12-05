@@ -19,8 +19,8 @@ I'm also a long-time iNaturalist volunteer and identifier ([my 2026 year in revi
 **[Reykjavik Robotics](https://github.com/samtreesandbushes/Reykjavik-Robotics)**
 Reviving discarded toy robots with salvaged parts, simple electronics and self-exploring software. An independent research project funded through RANNÍS (2026–27), in collaboration with SORPA, the Reykjavík capital area's waste management company. It includes Toy Fieldnotes, a browser workbench where an LLM drives a scrap toy through an Arduino, with human observations as its only feedback.
 
-**Field Guides for Forgotten Realms** · [spotters-guide](https://github.com/samtreesandbushes/spotters-guide)
-Generative spotter's guides: pick a group of living things and a place, and get a printable guide built from iNaturalist records and openly licensed photos. Styled editions for particular places include Rote Wand, St. Gerold and the Biosphere Reserve Großes Walsertal in Austria, and Arctic Hideaway in Norway. It began at the Rote Wand Artsummer 2026 residency with Christoph Matt ([Studio Matt](https://www.studiomatt.org/)) and Miglė Palkevičiūtė.
+**[Field Guides for Forgotten Realms](https://github.com/samtreesandbushes/Field_Guides_for_Forgotten_Realms)**
+Generative spotter's guides: pick a group of living things and a place, and get a printable guide built from iNaturalist records and openly licensed photos. Styled editions for particular places are underway or planned, including Rote Wand, St. Gerold and the Biosphere Reserve Großes Walsertal in Austria, and Arctic Hideaway in Norway.
 
 ---
 
@@ -34,6 +34,9 @@ A Jupyter notebook that exports iNaturalist observations into iRecord-ready spre
 
 **[basiljs](https://github.com/samtreesandbushes/basiljs)**
 Generative typography and automated book layout for Adobe InDesign using basil.js: random type effects, rotated frame layouts and a data-driven comic generator.
+
+**[non-flowers](https://github.com/samtreesandbushes/non-flowers)**
+Code and design experiments behind *Non Flowers* (2021), a book with Thomas Pausz: images rebuilt from symbols, text drawn along paths and broken-up type.
 
 
 ---
