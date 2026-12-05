@@ -1,5 +1,3 @@
-<p><a href="https://github.com/samtreesandbushes/non-flowers"><img src="https://raw.githubusercontent.com/samtreesandbushes/non-flowers/main/docs/symbol-image-generator.gif" height="96"></a><a href="https://github.com/samtreesandbushes/Reykjavik-Robotics"><img src="https://raw.githubusercontent.com/samtreesandbushes/Reykjavik-Robotics/main/media/blue-robot-spin/robot-blue-360.gif" height="96"></a><a href="https://github.com/samtreesandbushes/non-flowers"><img src="https://raw.githubusercontent.com/samtreesandbushes/non-flowers/main/docs/symbol-image-generator.gif" height="96"></a><a href="https://github.com/samtreesandbushes/Reykjavik-Robotics"><img src="https://raw.githubusercontent.com/samtreesandbushes/Reykjavik-Robotics/main/media/blue-robot-spin/robot-blue-360.gif" height="96"></a><a href="https://github.com/samtreesandbushes/non-flowers"><img src="https://raw.githubusercontent.com/samtreesandbushes/non-flowers/main/docs/symbol-image-generator.gif" height="96"></a><a href="https://github.com/samtreesandbushes/Reykjavik-Robotics"><img src="https://raw.githubusercontent.com/samtreesandbushes/Reykjavik-Robotics/main/media/blue-robot-spin/robot-blue-360.gif" height="96"></a></p>
-
 # Sam Rees
 
 Artist, lecturer and hackspace manager at the **Iceland University of the Arts** in Reykjavík. My work spans physical computing, generative design, AI and biological recording: robotic dioramas, interactive installations, DIY field tools for recording insects - tools, hardware and software that makes deliberately messy design
@@ -20,6 +18,8 @@ I'm also a long-time iNaturalist volunteer and identifier ([my 2026 year in revi
 
 🤖 **[Reykjavik Robotics](https://github.com/samtreesandbushes/Reykjavik-Robotics)**
 Reviving discarded toy robots with salvaged parts, simple electronics and self-exploring software, drawing on my research archive of 50–70 toy robots. An independent research project funded through RANNÍS, the Icelandic Centre for Research (2026–27), in collaboration with SORPA, the Reykjavík capital area's waste management company. It includes **Electronic Ethograms** (toys gone wild), a browser workbench where an LLM drives a scrap toy through an Arduino and logs its behaviour, with human observations as its only feedback.
+
+<a href="https://github.com/samtreesandbushes/Reykjavik-Robotics"><img src="https://raw.githubusercontent.com/samtreesandbushes/Reykjavik-Robotics/main/media/blue-robot-spin/robot-blue-360.gif" height="80"></a>
 
 🐞 **[Field Guides for Forgotten Realms](https://github.com/samtreesandbushes/Field_Guides_for_Forgotten_Realms)**
 Generative spotter's guides: pick a group of living things and a place, and get a printable guide built from iNaturalist records and openly licensed photos. It builds on my own biological recording: over 60,000 observations, 7,000 species and 90,000 identifications on iNaturalist. Styled editions for particular places are underway or planned, including Rote Wand, St. Gerold and the Biosphere Reserve Großes Walsertal in Austria, and Arctic Hideaway in Norway.
@@ -45,6 +45,8 @@ Generative typography and automated book layout for Adobe InDesign using basil.j
 
 🌸 **[Non Flowers](https://github.com/samtreesandbushes/non-flowers)**
 Code and design experiments behind *Non Flowers* (2021), a book I designed for Thomas Pausz: images rebuilt from symbols, text drawn along paths and broken-up type.
+
+<a href="https://github.com/samtreesandbushes/non-flowers"><img src="https://raw.githubusercontent.com/samtreesandbushes/non-flowers/main/docs/symbol-image-generator.gif" height="80"></a>
 
 
 ---
