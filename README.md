@@ -36,7 +36,7 @@ A Jupyter notebook that exports iNaturalist observations into iRecord-ready spre
 Generative typography and automated book layout for Adobe InDesign using basil.js: random type effects, rotated frame layouts and a data-driven comic generator.
 
 **[non-flowers](https://github.com/samtreesandbushes/non-flowers)**
-Code and design experiments behind *Non Flowers* (2021), a book with Thomas Pausz: images rebuilt from symbols, text drawn along paths and broken-up type.
+Code and design experiments behind *Non Flowers* (2021), a book by Thomas Pausz that I designed: images rebuilt from symbols, text drawn along paths and broken-up type.
 
 
 ---
