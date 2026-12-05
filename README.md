@@ -8,7 +8,7 @@ I founded the IUA hackspace in 2018 and have taught creative coding, physical co
 
 💀 Even older portfolio 2003-2006 : https://github.com/samtreesandbushes/samsworld-archive
 
-🦒 New portfolio: coming soon! <img src="https://web.archive.org/web/20091019141209im_/http://es.geocities.com/melgarbeatles6/construction.gif" height="36">
+🦒 New portfolio: coming soon!
 
 I'm also a long-time iNaturalist volunteer and identifier ([my 2026 year in review](https://www.inaturalist.org/stats/2026/sbushes)).
 
