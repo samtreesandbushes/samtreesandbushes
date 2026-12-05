@@ -22,6 +22,9 @@ Reviving discarded toy robots with salvaged parts, simple electronics and self-e
 **[Field Guides for Forgotten Realms](https://github.com/samtreesandbushes/Field_Guides_for_Forgotten_Realms)**
 Generative spotter's guides: pick a group of living things and a place, and get a printable guide built from iNaturalist records and openly licensed photos. Styled editions for particular places are underway or planned, including Rote Wand, St. Gerold and the Biosphere Reserve Großes Walsertal in Austria, and Arctic Hideaway in Norway.
 
+**[Portable Printer Archive](https://github.com/samtreesandbushes/portable-printer-archive)**
+A collection of portable printers and drawing machines and connected research.
+
 ---
 
 ## Earlier projects
@@ -51,4 +54,3 @@ Python · JavaScript · p5.js · Processing · basil.js · Arduino and microcont
 ## Elsewhere
 
 - Part-time MSc at the University of Edinburgh. Coursework code, including work on particle swarm optimisation for training neural networks, is kept private under university rules.
-- Current projects not yet on GitHub: the **Portable Printer Archive** (a collection of portable printers and drawing machines and connected research ) 
