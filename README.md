@@ -38,7 +38,7 @@ Low-cost tools for recording pollinators, made during a residency at the EU Join
 **[iNatiRecord](https://github.com/samtreesandbushes/iNatiRecord)**
 A Jupyter notebook that exports iNaturalist observations into iRecord-ready spreadsheets (with OS grid references), written when the official data link between the two platforms broke.
 
-**[basiljs](https://github.com/samtreesandbushes/basiljs)**
+**[Generative Graphic Design](https://github.com/samtreesandbushes/generative-graphic-design)**
 Generative typography and automated book layout for Adobe InDesign using basil.js: random type effects, rotated frame layouts and a data-driven comic generator.
 
 **[Non Flowers](https://github.com/samtreesandbushes/non-flowers)**
