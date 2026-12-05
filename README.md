@@ -1,4 +1,4 @@
-# Sam Rees
+# Sam.T.Rees
 
 Artist, designer, technologist, naturalist and hackspace manager at the **Iceland University of the Arts** in Reykjavík. My work spans physical computing, generative design, AI and biological recording: robotic dioramas, interactive installations, DIY field tools for recording insects - tools, hardware and software that makes deliberately messy design
 
@@ -9,8 +9,6 @@ I founded the IUA hackspace in 2018 and have taught creative coding, physical co
 💀 Even older portfolio 2003-2006 : https://github.com/samtreesandbushes/samsworld-archive
 
 🦒 New portfolio: coming soon!
-
-I'm also a long-time iNaturalist volunteer and identifier ([my 2026 year in review](https://www.inaturalist.org/stats/2026/sbushes)).
 
 ---
 
