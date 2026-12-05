@@ -30,7 +30,7 @@ Generative typography and automated book layout for Adobe InDesign using basil.j
 
 ## Tools I use and teach
 
-Python · JavaScript · p5.js · Processing · basil.js · Arduino and microcontrollers · microcomputers · TouchDesigner · sensors and actuators · 3D scanning · microscopy
+Python · JavaScript · p5.js · Processing · basil.js · Arduino and microcontrollers · microcomputers · TouchDesigner · sensors and actuators · photogrammetry and 3D scanning · microscopy
 
 ## Elsewhere
 
