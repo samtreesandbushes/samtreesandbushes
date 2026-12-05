@@ -20,7 +20,7 @@ I'm also a long-time iNaturalist volunteer and identifier ([my 2026 year in revi
 Reviving discarded toy robots with salvaged parts, simple electronics and self-exploring software. An independent research project funded through RANNÍS (2026–27), in collaboration with SORPA, the Reykjavík capital area's waste management company. It includes Toy Fieldnotes, a browser workbench where an LLM drives a scrap toy through an Arduino, with human observations as its only feedback.
 
 **[PollinatorProjects](https://github.com/samtreesandbushes/PollinatorProjects)**
-Low-cost tools for recording pollinators, made during a residency at the EU Joint Research Centre makerspace (Milan, 2021): a motion-triggered phone camera trap, a CO₂ knock-out pot for insects, and AR markers for field recording.
+Low-cost tools for recording pollinators, made during a residency at the EU Joint Research Centre makerspace (Milan, 2021): a motion-triggered phone camera trap, CO₂ knock-out pot experiments for insects, and playful AR experiments for field recording.
 
 **[iNatiRecord](https://github.com/samtreesandbushes/iNatiRecord)**
 A Jupyter notebook that exports iNaturalist observations into iRecord-ready spreadsheets (with OS grid references), written when the official data link between the two platforms broke.
