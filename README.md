@@ -17,7 +17,7 @@ I'm also a long-time iNaturalist volunteer and identifier ([my 2026 year in revi
 ## Current projects
 
 **[Reykjavik Robotics](https://github.com/samtreesandbushes/Reykjavik-Robotics)**
-Reviving discarded toy robots with salvaged parts, simple electronics and self-exploring software. An independent research project funded through RANNÍS (2026–27), in collaboration with SORPA, the Reykjavík capital area's waste management company. It includes **Electronic Ethograms** (toys gone wild), a browser workbench where an LLM drives a scrap toy through an Arduino and logs its behaviour, with human observations as its only feedback.
+Reviving discarded toy robots with salvaged parts, simple electronics and self-exploring software. An independent research project funded through RANNÍS, the Icelandic Centre for Research (2026–27), in collaboration with SORPA, the Reykjavík capital area's waste management company. It includes **Electronic Ethograms** (toys gone wild), a browser workbench where an LLM drives a scrap toy through an Arduino and logs its behaviour, with human observations as its only feedback.
 
 **[Field Guides for Forgotten Realms](https://github.com/samtreesandbushes/Field_Guides_for_Forgotten_Realms)**
 Generative spotter's guides: pick a group of living things and a place, and get a printable guide built from iNaturalist records and openly licensed photos. Styled editions for particular places are underway or planned, including Rote Wand, St. Gerold and the Biosphere Reserve Großes Walsertal in Austria, and Arctic Hideaway in Norway.
