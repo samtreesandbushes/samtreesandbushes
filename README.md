@@ -6,9 +6,9 @@ I founded the IUA hackspace in 2018 and have taught creative coding, physical co
 
 🎨 Older portfolio 2008-2018: [ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/)
 
-💀 <img src="https://web.archive.org/web/20090820084617im_/http://geocities.com/HotSprings/2615/images/skull.gif" height="22"> Even older portfolio 2003-2006 : https://github.com/samtreesandbushes/samsworld-archive
+💀 Even older portfolio 2003-2006 : https://github.com/samtreesandbushes/samsworld-archive
 
-🦒 New portfolio: coming soon! <img src="https://web.archive.org/web/20091025030825im_/http://www.geocities.com/qtpie3365/giraffe.gif" height="40"> <img src="https://web.archive.org/web/20091019141209im_/http://es.geocities.com/melgarbeatles6/construction.gif" height="36">
+🦒 New portfolio: coming soon! <img src="https://web.archive.org/web/20091019141209im_/http://es.geocities.com/melgarbeatles6/construction.gif" height="36">
 
 I'm also a long-time iNaturalist volunteer and identifier ([my 2026 year in review](https://www.inaturalist.org/stats/2026/sbushes)).
 
@@ -32,7 +32,7 @@ My research archive of over 50 portable printers, duplicators and drawing machin
 🌋 **[Lavaforming robot](https://github.com/samtreesandbushes/lavaforming-robot)**
 A quadruped robot made for the *Lavaforming* installation at Listasafn Reykjavíkur (Reykjavík Art Museum). *Lavaforming*, s.ap arkitektar's project imagining cities built from flowing lava, was Iceland's pavilion at the 2025 Venice Architecture Biennale.
 
-🐝 <img src="https://web.archive.org/web/20090724093747im_/http://www.geocities.com/sharpoodle/a_beeround.gif" height="30"> **[PollinatorProjects](https://github.com/samtreesandbushes/PollinatorProjects)**
+🐝 **[PollinatorProjects](https://github.com/samtreesandbushes/PollinatorProjects)**
 Low-cost tools for recording pollinators, made during a residency at the EU Joint Research Centre makerspace (Milan, 2021): a motion-triggered phone camera trap, CO₂ knock-out pot experiments for insects, and playful AR experiments for field recording.
 
 📓 **[iNatiRecord](https://github.com/samtreesandbushes/iNatiRecord)**
