@@ -14,20 +14,23 @@ I founded the IUA hackspace in 2018 and have taught creative coding, physical co
 
 ## Current projects <img src="https://web.archive.org/web/20090829095811im_/http://geocities.com/uspa.geo/new6.gif" height="30">
 
+<a href="https://github.com/samtreesandbushes/Reykjavik-Robotics"><img src="https://raw.githubusercontent.com/samtreesandbushes/Reykjavik-Robotics/main/media/blue-robot-spin/robot-blue-360.gif" align="right" width="36%"></a>
 🤖 **[Reykjavik Robotics](https://github.com/samtreesandbushes/Reykjavik-Robotics)**
 Reviving discarded toy robots with salvaged parts, simple electronics and self-exploring software, drawing on my research archive of 50–70 toy robots. An independent research project funded through RANNÍS, the Icelandic Centre for Research (2026–27), in collaboration with SORPA, the Reykjavík capital area's waste management company. It includes **Electronic Ethograms** (toys gone wild), a browser workbench where an LLM drives a scrap toy through an Arduino and logs its behaviour, with human observations as its only feedback.
 
-<a href="https://github.com/samtreesandbushes/Reykjavik-Robotics"><img src="https://raw.githubusercontent.com/samtreesandbushes/Reykjavik-Robotics/main/media/blue-robot-spin/robot-blue-360.gif" width="100%"></a>
+<br clear="right">
 
+<a href="https://github.com/samtreesandbushes/Field_Guides_for_Forgotten_Realms"><img src="media/insect.jpg" align="right" width="36%"></a>
 🐞 **[Field Guides for Forgotten Realms](https://github.com/samtreesandbushes/Field_Guides_for_Forgotten_Realms)**
 Generative spotter's guides: pick a group of living things and a place, and get a printable guide built from iNaturalist records and openly licensed photos. It builds on my own biological recording: over 60,000 observations, 7,000 species and 90,000 identifications on iNaturalist. Styled editions for particular places are underway or planned, including Rote Wand, St. Gerold and the Biosphere Reserve Großes Walsertal in Austria, and Arctic Hideaway in Norway.
 
-<a href="https://github.com/samtreesandbushes/Field_Guides_for_Forgotten_Realms"><img src="media/insect.jpg" width="100%"></a>
+<br clear="right">
 
+<a href="https://github.com/samtreesandbushes/portable-printer-archive"><img src="https://raw.githubusercontent.com/samtreesandbushes/portable-printer-archive/main/docs/the-big-press.jpg" align="right" width="36%"></a>
 🖨️ **[Portable Printer Archive](https://github.com/samtreesandbushes/portable-printer-archive)**
 My research archive of over 50 portable printers, duplicators and drawing machines, from hectographs and Print Gocco to toy printers. It looks back at the history of DIY and home printing, and at simple print mechanics that could be rebuilt in makerspaces and fab labs. Machines from the archive have printed record covers for Traktorinn Records (Iceland) and Carrier Records (USA), and I explore it with students through printer hacks and a yearly publication.
 
-<a href="https://github.com/samtreesandbushes/portable-printer-archive"><img src="https://raw.githubusercontent.com/samtreesandbushes/portable-printer-archive/main/docs/the-big-press.jpg" width="100%"></a>
+<br clear="right">
 
 ---
 
