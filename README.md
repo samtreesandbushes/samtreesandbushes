@@ -24,6 +24,8 @@ Reviving discarded toy robots with salvaged parts, simple electronics and self-e
 🐞 **[Field Guides for Forgotten Realms](https://github.com/samtreesandbushes/Field_Guides_for_Forgotten_Realms)**
 Generative spotter's guides: pick a group of living things and a place, and get a printable guide built from iNaturalist records and openly licensed photos. It builds on my own biological recording: over 60,000 observations, 7,000 species and 90,000 identifications on iNaturalist. Styled editions for particular places are underway or planned, including Rote Wand, St. Gerold and the Biosphere Reserve Großes Walsertal in Austria, and Arctic Hideaway in Norway.
 
+<a href="https://github.com/samtreesandbushes/Field_Guides_for_Forgotten_Realms"><img src="media/insect.jpg" height="80"></a>
+
 🖨️ **[Portable Printer Archive](https://github.com/samtreesandbushes/portable-printer-archive)**
 My research archive of over 50 portable printers, duplicators and drawing machines, from hectographs and Print Gocco to toy printers. It looks back at the history of DIY and home printing, and at simple print mechanics that could be rebuilt in makerspaces and fab labs. Machines from the archive have printed record covers for Traktorinn Records (Iceland) and Carrier Records (USA), and I explore it with students through printer hacks and a yearly publication.
 
