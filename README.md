@@ -27,7 +27,7 @@ Generative spotter's guides: pick a group of living things and a place, and get 
 ## Earlier projects
 
 **[Lavaforming robot](https://github.com/samtreesandbushes/lavaforming-robot)**
-A small legged robot made for *Lavaforming*, s.ap arkitektar's project imagining cities built from flowing lava (Iceland's pavilion at the 2025 Venice Architecture Biennale).
+A quadruped robot made for the *Lavaforming* installation at Listasafn Reykjavíkur (Reykjavík Art Museum). *Lavaforming*, s.ap arkitektar's project imagining cities built from flowing lava, was Iceland's pavilion at the 2025 Venice Architecture Biennale.
 
 **[PollinatorProjects](https://github.com/samtreesandbushes/PollinatorProjects)**
 Low-cost tools for recording pollinators, made during a residency at the EU Joint Research Centre makerspace (Milan, 2021): a motion-triggered phone camera trap, CO₂ knock-out pot experiments for insects, and playful AR experiments for field recording.
