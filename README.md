@@ -23,7 +23,7 @@ Reviving discarded toy robots with salvaged parts, simple electronics and self-e
 Generative spotter's guides: pick a group of living things and a place, and get a printable guide built from iNaturalist records and openly licensed photos. Styled editions for particular places are underway or planned, including Rote Wand, St. Gerold and the Biosphere Reserve Großes Walsertal in Austria, and Arctic Hideaway in Norway.
 
 **[Portable Printer Archive](https://github.com/samtreesandbushes/portable-printer-archive)**
-A collection of portable printers and drawing machines and connected research.
+My collection of 50–70 portable printers, duplicators and drawing machines, from hectographs and Print Gocco to toy printers. It looks back at the history of DIY and home printing, and at simple print mechanics that could be rebuilt in makerspaces and fab labs. Machines from the archive have printed record covers for Traktorinn Records (Iceland) and Carrier Records (USA), and I explore it with students through printer hacks and a yearly publication.
 
 ---
 
