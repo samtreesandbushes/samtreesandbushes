@@ -14,10 +14,17 @@ I'm also a long-time iNaturalist volunteer and identifier ([my 2026 year in revi
 
 ---
 
-## Selected projects
+## Current projects
 
 **[Reykjavik Robotics](https://github.com/samtreesandbushes/Reykjavik-Robotics)**
 Reviving discarded toy robots with salvaged parts, simple electronics and self-exploring software. An independent research project funded through RANNÍS (2026–27), in collaboration with SORPA, the Reykjavík capital area's waste management company. It includes Toy Fieldnotes, a browser workbench where an LLM drives a scrap toy through an Arduino, with human observations as its only feedback.
+
+**Field Guides for Forgotten Realms** · [spotters-guide](https://github.com/samtreesandbushes/spotters-guide)
+Generative spotter's guides: pick a group of living things and a place, and get a printable guide built from iNaturalist records and openly licensed photos. Styled editions for particular places include Rote Wand, St. Gerold and the Biosphere Reserve Großes Walsertal in Austria, and Arctic Hideaway in Norway. It began at the Rote Wand Artsummer 2026 residency with Christoph Matt ([Studio Matt](https://www.studiomatt.org/)) and Miglė Palkevičiūtė.
+
+---
+
+## Earlier projects
 
 **[PollinatorProjects](https://github.com/samtreesandbushes/PollinatorProjects)**
 Low-cost tools for recording pollinators, made during a residency at the EU Joint Research Centre makerspace (Milan, 2021): a motion-triggered phone camera trap, CO₂ knock-out pot experiments for insects, and playful AR experiments for field recording.
