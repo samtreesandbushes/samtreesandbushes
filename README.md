@@ -16,7 +16,7 @@ I founded the IUA hackspace in 2018 and have taught creative coding, physical co
 
 <a href="https://github.com/samtreesandbushes/Reykjavik-Robotics"><img src="https://raw.githubusercontent.com/samtreesandbushes/Reykjavik-Robotics/main/media/blue-robot-spin/robot-blue-360.gif" align="right" width="36%"></a>
 🤖 **[Reykjavik Robotics](https://github.com/samtreesandbushes/Reykjavik-Robotics)**
-Reviving discarded toy robots with salvaged parts, simple electronics and software, drawing on my research archive of 50–70 toy robots. An independent research project supported by Tækniþróunarsjóður (the Technology Development Fund), administered by RANNÍS, the Icelandic Centre for Research (2026–27), in collaboration with SORPA, the Reykjavík capital area's waste management company. It includes **Electronic Ethograms** (toys gone wild), a browser workbench where an LLM drives a scrap toy through an Arduino and logs its behaviour, with human observations as its only feedback.
+Reviving discarded toy robots with salvaged parts, simple electronics and software, drawing on my research archive of 50–70 toy robots. An independent research project supported by Tækniþróunarsjóður (the Technology Development Fund), administered by RANNÍS, the Icelandic Centre for Research (2026–27), in collaboration with SORPA, the Reykjavík capital area's waste management company. It includes **Electronic Ethograms** (toys gone wild), in development and not public yet.
 
 <br clear="right">
 
