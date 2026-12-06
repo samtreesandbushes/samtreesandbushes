@@ -16,7 +16,7 @@ I founded the IUA hackspace in 2018 and have taught creative coding, physical co
 
 <a href="https://github.com/samtreesandbushes/Reykjavik-Robotics"><img src="https://raw.githubusercontent.com/samtreesandbushes/Reykjavik-Robotics/main/media/blue-robot-spin/robot-blue-360.gif" align="right" width="36%"></a>
 🤖 **[Reykjavik Robotics](https://github.com/samtreesandbushes/Reykjavik-Robotics)**
-Reviving discarded toy robots with salvaged parts, simple electronics and self-exploring software, drawing on my research archive of 50–70 toy robots. An independent research project funded through RANNÍS, the Icelandic Centre for Research (2026–27), in collaboration with SORPA, the Reykjavík capital area's waste management company. It includes **Electronic Ethograms** (toys gone wild), a browser workbench where an LLM drives a scrap toy through an Arduino and logs its behaviour, with human observations as its only feedback.
+Reviving discarded toy robots with salvaged parts, simple electronics and self-exploring software, drawing on my research archive of 50–70 toy robots. An independent research project supported by Tækniþróunarsjóður (the Technology Development Fund), administered by RANNÍS, the Icelandic Centre for Research (2026–27), in collaboration with SORPA, the Reykjavík capital area's waste management company. It includes **Electronic Ethograms** (toys gone wild), a browser workbench where an LLM drives a scrap toy through an Arduino and logs its behaviour, with human observations as its only feedback.
 
 <br clear="right">
 
@@ -42,7 +42,7 @@ Interactive robotic dioramas, 2016–2023: photos, videos and links from exhibit
 <a href="https://github.com/samtreesandbushes/robotic-dioramas"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/62_unicornblupink2brighter600.jpg" height="160"></a>
 
 🌋 **[Lavaforming robot](https://github.com/samtreesandbushes/lavaforming-robot)**
-A quadruped robot made for the *Lavaforming* installation at Listasafn Reykjavíkur (Reykjavík Art Museum). *Lavaforming*, s.ap arkitektar's project imagining cities built from flowing lava, was Iceland's pavilion at the 2025 Venice Architecture Biennale.
+A quadruped robot prototype built with s.ap arkitektar to test their needs for robotics, later shown in *Lavaforming* at Listasafn Reykjavíkur (Reykjavík Art Museum). *Lavaforming*, s.ap arkitektar's project imagining cities built from flowing lava, was Iceland's pavilion at the 2025 Venice Architecture Biennale.
 
 🐝 **[PollinatorProjects](https://github.com/samtreesandbushes/PollinatorProjects)**
 Low-cost tools for recording pollinators, made during a residency at the EU Joint Research Centre makerspace (Milan, 2021): a motion-triggered phone camera trap, CO₂ knock-out pot experiments for insects, and playful AR experiments for field recording.
