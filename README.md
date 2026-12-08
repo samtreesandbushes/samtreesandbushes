@@ -14,7 +14,7 @@ Artist, designer, technologist, naturalist - hackspace manager at the **Iceland 
 
 <a href="https://github.com/samtreesandbushes/Reykjavik-Robotics"><img src="https://raw.githubusercontent.com/samtreesandbushes/Reykjavik-Robotics/main/media/blue-robot-spin/robot-blue-360.gif" align="right" width="36%"></a>
 🤖 **[Reykjavik Robotics](https://github.com/samtreesandbushes/Reykjavik-Robotics)**
-Reviving discarded toy robots with salvaged parts, simple electronics and software, drawing on my research archive of 50–70 toy robots. An independent research project supported by Tækniþróunarsjóður (the Technology Development Fund), administered by RANNÍS, the Icelandic Centre for Research (2026–27), in collaboration with SORPA, the Reykjavík capital area's waste management company. It includes **Electronic Ethograms** (toys gone wild), in development and not public yet.
+Reviving discarded toy robots with salvaged parts, simple electronics and software, drawing on my research archive of 50–70 toy robots. An independent research project supported by Tækniþróunarsjóður (the Technology Development Fund), administered by RANNÍS, the Icelandic Centre for Research (2026–27), in collaboration with SORPA, the Reykjavík capital area's waste management company. 
 
 <br clear="right">
 
