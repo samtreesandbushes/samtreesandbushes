@@ -1,8 +1,6 @@
 # Sam.T.Rees
 
-Artist, designer, technologist, naturalist - hackspace manager at the **Iceland University of the Arts** in Reykjavík. My work spans physical computing, generative design, AI and biological recording: robotic dioramas, interactive installations, DIY field tools for recording insects - tools, hardware and software that makes deliberately messy design
-
-I founded the IUA hackspace in 2018 and have taught creative coding, physical computing and interactive media to art and design students at the university since 2014. 
+Artist, designer, technologist, naturalist - hackspace manager at the **Iceland University of the Arts** in Reykjavík. My work spans physical computing, generative design, AI and biological recording: robotic dioramas, interactive installations, DIY field tools for recording insects - tools, hardware and software that makes deliberately messy design. I've taught creative coding, physical computing and interactive media to art and design students at the university since 2014. 
 
 🎨 Older portfolio 2008-2018: [ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/)
 
