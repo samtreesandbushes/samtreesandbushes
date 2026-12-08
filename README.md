@@ -20,7 +20,7 @@ Reviving discarded toy robots with salvaged parts, simple electronics and softwa
 
 <a href="https://github.com/samtreesandbushes/Field_Guides_for_Forgotten_Realms"><img src="media/insect.jpg" align="right" width="36%"></a>
 🐞 **[Field Guides for Forgotten Realms](https://github.com/samtreesandbushes/Field_Guides_for_Forgotten_Realms)**
-Generative spotter's guides: pick a group of living things and a place, and get a printable guide built from iNaturalist records and openly licensed photos. It builds on my own biological recording: over 60,000 observations, 7,000 species and 90,000 identifications on iNaturalist. Styled editions for particular places are underway or planned, including Rote Wand, St. Gerold and the Biosphere Reserve Großes Walsertal in Austria, and Arctic Hideaway in Norway.
+Generative spotter's guides: pick a group of living things and a place, and get a printable guide built from iNaturalist records and openly licensed photos. It builds on my own experiences of biological recording: over 60,000 observations, 7,000 species and 90,000 identifications on iNaturalist. Styled editions for particular places are underway or planned, including Rote Wand, St. Gerold and the Biosphere Reserve Großes Walsertal in Austria, and Arctic Hideaway in Norway.
 
 <br clear="right">
 
